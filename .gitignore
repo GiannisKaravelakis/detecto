@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local settings and generated data
+.env
+backend/data/
+backend/logs/
+backend/weights/
+*.pt
+
+# Frontend
+node_modules/
+frontend/dist/
